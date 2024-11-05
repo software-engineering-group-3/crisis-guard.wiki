@@ -1,31 +1,42 @@
 ## Functional Requirements  
 
-**User Roles and Permissions:**    
+| Requirement ID | Description                                                                                         | Priority | Acceptance criteria                                                                                              |
+|----------------|-----------------------------------------------------------------------------------------------------|----------|------------------------------------------------------------------------------------------------------------------|
+| F-001          | Submit disaster details (type, location, description, photos, coordinates, etc.) without an account | High     | Any user can create a new disaster report with details about the disaster.                                       |
+| F-002          | View the map with pins indicating reports, resources, and shelters                                  | High     | Any user can access the interactive map and see pins                                                             |
+| F-003          | OAuth Login/Signup                                                                                  | High     | Any user can use 3rd party accounts to sign up or login to CrisisGuard                                           |
+| F-004          | Monitor status updates (e.g., Submitted, In Progress, Resolved).                                    | Medium   | Signed-in users that submitted a report can view the report's status                                             |
+| F-005          | Push notifications through Firebase Cloud Messaging                                                 | High     | Signed-in users receive a push notification when a relevant disaster is reported                                 |
+| F-006          | Email alerts to users                                                                               | Medium   | Signed-in users receive an email when a relevant disaster is reported                                            |
+| F-007          | Authorities can approve/reject reports, categorize, prioritize, and link similar incidents          | High     | Authorities can select a report and choose to confirm and reject it, as well as to add additional details to it  |
+| F-008          | Send safety warnings and resource updates to citizens                                               | High     | Authorities can manually send a safety warning to all relevant signed-in users                                   |
+| F-009          | Dashboard with incident stats and export data.                                                      | Medium   | Authorities can access statistics about disasters and export it in one or more formats.                          |
+| F-010          | Manage and coordinate resources with humanitarian organizations                                     | Medium   | Authorities can use CrisisGuard to establish two-way communication with humanitarian organizations               |
+| F-011          | Access reports indicating citizens’ specific needs (shelter, food, medical assistance)              | Medium   | Humanitarian organizations can view estimates of needed resources based on the type and location of the disaster |
+| F-012          | Update availability of resources (e.g., Available, Full, Out of Stock).                             | High     | Humanitarian organizations can set the amounts of specific resources they can provide                            |
+| F-013          | Add information about shelters                                                                      | High     | Humanitarian organizations can manually add pins to the map indicating shelter locations                         |
+
+**User Roles and Permissions:** 
 
 1. **Unsigned Users:**    
-   - **Report Incidents:** Submit disaster details (type, location, description, photos, coordinates, etc.) without an account.  
-   - **Access to Map:** View the map with pins indicating reports, resources, and shelters.   
+   - F-001
+   - F-002
 
 2. **Citizens:**  
-   - **OAuth 2.0 Login:** Sign up and log in using Google.  
-   - **Report Incidents:** Submit disaster details (type, location, description, photos, coordinates, etc.). 
-   - **Track Report Status:** Monitor status updates (e.g., Submitted, In Progress, Resolved).   
-   - **Push Notifications:** System sends push notifications through Firebase Cloud Messaging for signed-in users.   
-   - **Email Messages:** System sends email alerts to users.   
-   - **Access to Map:** View the map with pins indicating reports, resources, and shelters.   
+   - all of the above
+   - F-003
+   - F-004
+   - F-005
+   - F-006
 
 3. **Authorities:**   
-   - **OAuth 2.0 Login:** Log in with Google for secure, role-based access.   
-   - **Incident Management:** Approve/reject reports, categorize, prioritize, and link similar incidents.   
-   - **Issue Alerts:** Send safety warnings and resource updates to citizens.   
-   - **Data and Reporting:** Dashboard with incident stats and export data.   
-   - **Resource Allocation:** Manage and coordinate resources with humanitarian organizations.   
-   - **Access to Map:** View the map with pins indicating reports, resources, and shelters.   
+   - all of the above
+   - F-008
+   - F-009
+   - F-010
+   - F-011
 
 4. **Humanitarian Organizations:** 
-   - **OAuth 2.0 Login:** Register and log in with Google for role-specific access.   
-   - **View Needs:** Access reports indicating citizens’ specific needs (shelter, food, medical assistance).   
-   - **Resource Tracking:** Update availability of resources (e.g., Available, Full, Out of Stock).   
-   - **Coordination:** Collaborate with authorities on response actions, add resources, and monitor incident areas.   
-   - **Shelters:** Add information about shelters.   
-   - **Access to Map:** View the map with pins indicating reports, resources, and shelters.
+   - all of the above
+   - F-012
+   - F-013
