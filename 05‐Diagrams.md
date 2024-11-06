@@ -1,6 +1,9 @@
 Use case diagram
 
-![Screenshot 2024-10-28 012623](https://github.com/user-attachments/assets/7c2e71fb-0072-4fc3-a2be-caf46b93c854)
+![useCaseDiag1](https://github.com/user-attachments/assets/3ebac2da-6e3c-4627-bb39-9a8cb908dced)
+![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
+![useCaseDiag3](https://github.com/user-attachments/assets/3be0693c-882f-440c-b8e5-3a1636a2aeae)
+
 
 
 Sequence diagram
