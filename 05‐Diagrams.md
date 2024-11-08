@@ -10,3 +10,5 @@
 **Sequence diagram**
 
 ![seq](https://github.com/user-attachments/assets/784d8f80-86a1-4653-9345-0c20d4155e03)
+![SeqDiag1](https://github.com/user-attachments/assets/67249500-5a40-49d4-bdfa-0994f6fcd03a)
+
