@@ -28,6 +28,15 @@
 Crisis Guard uses a single instance of **PostgreSQL** running in a separate process on the same physical machine as the REST server.<br>
 A single instance is used as data storage is largely focused only on relational data storage in the form of diaster reports, so multiple instances would not provide much benefit.
 
+The database is implemented with a structure of a **relational database**, and is realized with data tables with predefined schemas. Data is stored in them using SQL, specifically in the PostgreSQL database management system.
+
+#### Main components of the database
+**Tables** - Data storage with a structured format
+**Rows** - Individual entries of a table
+**Columns** - Attributes of the data
+**Primary keys** - Unique identifier for each record
+**Foreign keys** - Linnks between tables to establish relationships
+
 ### Network protocols
 
 Crisis Guard, being a REST application, communicates over **HTTP** using GET, PUT, POST and DELETE methods.<br><br>
