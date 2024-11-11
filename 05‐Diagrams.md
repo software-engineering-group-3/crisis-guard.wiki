@@ -1,4 +1,4 @@
-**Use case diagrams**
+# **Use case diagrams**
 
 ![useCaseDiag1](https://github.com/user-attachments/assets/3ebac2da-6e3c-4627-bb39-9a8cb908dced)
 ![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
@@ -6,7 +6,7 @@
 ![useCaseDiag4](https://github.com/user-attachments/assets/fea9166e-aeb8-4e89-97ed-cf3f010c3472)
 
 
-# **Sequence diagram**
+# **Sequence diagrams**
 ### User login
 ![seq](https://github.com/user-attachments/assets/784d8f80-86a1-4653-9345-0c20d4155e03)
 ### Fetching map data
