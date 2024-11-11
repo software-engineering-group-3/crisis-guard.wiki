@@ -4,6 +4,7 @@
 ![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
 ![useCaseDiag3](https://github.com/user-attachments/assets/3be0693c-882f-440c-b8e5-3a1636a2aeae)
 ![useCaseDiag4](https://github.com/user-attachments/assets/fea9166e-aeb8-4e89-97ed-cf3f010c3472)
+![sequence_3](https://github.com/user-attachments/assets/4517fa30-942f-4a4e-824d-edcfeaf4d82c)
 
 
 
