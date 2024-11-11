@@ -28,14 +28,6 @@
 Crisis Guard uses a single instance of **PostgreSQL** running in a separate process on the same physical machine as the REST server.<br>
 A single instance is used as data storage is largely focused only on relational data storage in the form of diaster reports, so multiple instances would not provide much benefit.
 
-The database is implemented with a structure of a **relational database**, and is realized with data tables with predefined schemas. Data is stored in them using SQL, specifically in the PostgreSQL database management system.
-
-#### Main components of the database
-**Tables** - Data storage with a structured format
-**Rows** - Individual entries of a table
-**Columns** - Attributes of the data
-**Primary keys** - Unique identifier for each record
-**Foreign keys** - Linnks between tables to establish relationships
 
 ### Network protocols
 
@@ -77,7 +69,15 @@ The front-end communicates with the back-end through HTTP requests, passing alon
 ## System organization - back-end
 
 ### Database instance
-The database instance is a PostgreSQL process configured using docker, hosted on the same machine as the rest of the back-end.
+
+The database is implemented with a structure of a **relational database**, and is realized with data tables with predefined schemas. Data is stored in them using SQL, specifically in the PostgreSQL database management system. The database instance is a PostgreSQL process configured using docker, hosted on the same machine as the rest of the back-end.
+
+#### Main components of the database
+  **Tables** - Data storage with a structured format
+  **Rows** - Individual entries of a table
+  **Columns** - Attributes of the data
+  **Primary keys** - Unique identifier for each record
+  **Foreign keys** - Linnks between tables to establish relationships
 
 ### OAuth subsystem
 Crisis Guard uses OAuth to support log-in, using 3rd party services to provide authentication credentials. The OAuth subsystem is an OAuth client sends requests to OAuth servers to fetch those credentials.<br>
