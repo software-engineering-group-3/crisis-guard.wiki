@@ -7,7 +7,7 @@
 
 
 **Sequence diagram**
-
+##nesto
 ![seq](https://github.com/user-attachments/assets/784d8f80-86a1-4653-9345-0c20d4155e03)
 ![SeqDiag1](https://github.com/user-attachments/assets/67249500-5a40-49d4-bdfa-0994f6fcd03a)
 ![sequence_3](https://github.com/user-attachments/assets/4517fa30-942f-4a4e-824d-edcfeaf4d82c)
