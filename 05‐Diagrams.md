@@ -6,7 +6,7 @@
 ![useCaseDiag4](https://github.com/user-attachments/assets/fea9166e-aeb8-4e89-97ed-cf3f010c3472)
 
 
-**Sequence diagram**
+# **Sequence diagram**
 ### User login
 ![seq](https://github.com/user-attachments/assets/784d8f80-86a1-4653-9345-0c20d4155e03)
 ### Fetching map data
