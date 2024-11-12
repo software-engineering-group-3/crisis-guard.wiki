@@ -8,3 +8,4 @@
 | NF-004         | Use OpenStreetMap for map display and Firebase Cloud Messaging for notifications. | High     |
 | NF-005         | Provide a setup and user guide for each module for future updates.                | Medium   |
 | NF-006         | Implement basic error logging for troubleshooting.                                | Medium   |
+| NF-007         | The application should work on both mobile devices (phones, tablets) and desktops.| High     |
