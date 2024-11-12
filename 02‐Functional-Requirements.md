@@ -11,10 +11,11 @@
 | F-007          | Authorities can approve/reject reports, categorize, prioritize, and link similar incidents          | High     | Authorities can select a report and choose to confirm and reject it, as well as to add additional details to it  |
 | F-008          | Send safety warnings and resource updates to citizens                                               | High     | Authorities can manually send a safety warning to all relevant signed-in users                                   |
 | F-009          | Dashboard with incident stats and export data.                                                      | Medium   | Authorities can access statistics about disasters and export it in one or more formats.                          |
-| F-010          | Manage and coordinate resources with humanitarian organizations                                     | Medium   | Authorities can use CrisisGuard to establish two-way communication with humanitarian organizations               |
-| F-011          | Access reports indicating citizens’ specific needs (shelter, food, medical assistance)              | Medium   | Humanitarian organizations can view estimates of needed resources based on the type and location of the disaster |
-| F-012          | Update availability of resources (e.g., Available, Full, Out of Stock).                             | High     | Humanitarian organizations can set the amounts of specific resources they can provide                            |
-| F-013          | Add information about shelters                                                                      | High     | Humanitarian organizations can manually add pins to the map indicating shelter locations                         |
+| F-010          | Create and assign tasks to humanitarian organizations based on their available resources.            | Medium   | Send real-time requests to organizations for specific resources (e.g., food, water, medical supplies) based on incident data.               |
+| F-011          | Track the status of resource requests (e.g., Pending, In Progress, Fulfilled) | Medium | View a dashboard showing the availability, allocation, and deployment of resources by each organization. |
+| F-012          | Access reports indicating citizens’ specific needs (shelter, food, medical assistance)              | Medium   | Humanitarian organizations can view estimates of needed resources based on the type and location of the disaster |
+| F-013          | Update availability of resources (e.g., Available, Full, Out of Stock).                             | High     | Humanitarian organizations can set the amounts of specific resources they can provide                            |
+| F-014          | Add information about shelters                                                                      | High     | Humanitarian organizations can manually add pins to the map indicating shelter locations                         |
 
 **User Roles and Permissions:** 
 
@@ -35,8 +36,9 @@
    - F-009
    - F-010
    - F-011
+   - F-012
 
 4. **Humanitarian Organizations:** 
    - all of the above
-   - F-012
    - F-013
+   - F-014
