@@ -19,5 +19,6 @@
 ![sequence_3](https://github.com/user-attachments/assets/4517fa30-942f-4a4e-824d-edcfeaf4d82c)
 
 # Database diagram
-![Flowcharts](https://github.com/user-attachments/assets/75687916-9a20-454c-bdbd-90bf1a0774c8)
+
+![Flowcharts (1)](https://github.com/user-attachments/assets/cc039850-e06e-4bad-b0f2-561fa26e1199)
 
