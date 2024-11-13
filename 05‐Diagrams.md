@@ -1,8 +1,12 @@
 # **Use case diagrams**
 
+### Diagram 1
 ![useCaseDiag1](https://github.com/user-attachments/assets/3ebac2da-6e3c-4627-bb39-9a8cb908dced)
+### Diagram 2
 ![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
+### Diagram 3
 ![useCaseDiag3](https://github.com/user-attachments/assets/3be0693c-882f-440c-b8e5-3a1636a2aeae)
+### Citizen Interactions(UC5, UC13, UC16)
 ![useCaseDiag4](https://github.com/user-attachments/assets/fea9166e-aeb8-4e89-97ed-cf3f010c3472)
 
 
