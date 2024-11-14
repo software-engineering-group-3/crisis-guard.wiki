@@ -24,6 +24,5 @@
 
 # Class diagram
 
-
-![UML class (2)](https://github.com/user-attachments/assets/6ff75f15-ce52-4b4f-aa77-f2f8ed91c201)
+![UML class (2)](https://github.com/user-attachments/assets/c1c6177d-8591-415b-ba79-ef0d1b593c9b)
 
