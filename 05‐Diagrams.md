@@ -20,6 +20,5 @@
 
 # Database diagram
 
-![Flowcharts (2)](https://github.com/user-attachments/assets/1f3172ad-1008-4151-85f5-bb79b7155f9a)
-
+![Flowcharts (3)](https://github.com/user-attachments/assets/937a7035-938a-4a07-9eea-c8f4952a3ada)
 
