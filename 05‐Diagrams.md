@@ -23,7 +23,7 @@
 ![Flowcharts (3)](https://github.com/user-attachments/assets/937a7035-938a-4a07-9eea-c8f4952a3ada)
 
 # Class diagram
-![UML class (1)](https://github.com/user-attachments/assets/f6b6dab9-be08-448b-a2a5-3708f3c717ea)
 
 
+![UML class (2)](https://github.com/user-attachments/assets/6ff75f15-ce52-4b4f-aa77-f2f8ed91c201)
 
