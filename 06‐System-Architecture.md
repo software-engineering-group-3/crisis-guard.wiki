@@ -94,7 +94,8 @@ A Java application using Spring, complete with repository classes that encapsula
 
 ### MVC pattern
 
-Crisis Guard uses a model-view-controller pattern, in which the backend interfaces with the database directly (model), sends the data to the front-end to render (view) and uses REST endpoints to communicate (controller).
+Crisis Guard uses Spring's model-view-controller pattern, in which the backend interfaces with the database directly (model), sends the data to the front-end to render (view) and uses REST endpoints to communicate (controller).<br><br>
+![spring_mvc](https://github.com/user-attachments/assets/51f852a5-3848-41b7-914f-6c81662c6c68)
 
 ### 3rd party APIs
 
