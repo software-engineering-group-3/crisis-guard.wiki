@@ -25,7 +25,9 @@
 ![Flowcharts (3)](https://github.com/user-attachments/assets/937a7035-938a-4a07-9eea-c8f4952a3ada)
 
 # Database diagram description
-[New Microsoft Word Document-1-3.pdf](https://github.com/user-attachments/files/18029501/New.Microsoft.Word.Document-1-3.pdf)
+![New Microsoft Word Document_page-0001](https://github.com/user-attachments/assets/ae90be1e-2dcd-4998-bd06-f4beddb90dd3)
+![New Microsoft Word Document_page-0002](https://github.com/user-attachments/assets/b78d9e5a-2446-4ce4-8321-b2d3ed4aab36)
+![New Microsoft Word Document_page-0003](https://github.com/user-attachments/assets/ceb24256-0dd0-4784-b71d-cf8c427f07b7)
 
 
 # Class diagram
