@@ -4,7 +4,7 @@
 ![useCaseDiag1](https://github.com/user-attachments/assets/3ebac2da-6e3c-4627-bb39-9a8cb908dced)
 ### Diagram 2(UC1, UC10, UC16)
 ![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
-### Diagram 3
+### Diagram 3(UC3)
 ![gotova1](https://github.com/user-attachments/assets/1830e178-18f6-447a-a4af-df5c23f2023d)
 ### Citizen Interactions(UC5, UC13, UC16)
 ![1000025151](https://github.com/user-attachments/assets/a4f6837d-1353-47e1-abe0-0cbcde40cd86)
