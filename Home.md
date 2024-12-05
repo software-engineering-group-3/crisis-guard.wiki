@@ -17,8 +17,32 @@
 Crisis Guard is a web application designed for crisis management. It offers secure login via OAuth 2.0 with Google and integrates with OpenStreetMap to display pins indicating reports and resources. The application fetches information on green areas, shelters, and essential resources such as sandbags, food, and water.
 
 ### Key Features:
-- **Notifications:**
-  - Implemented via Firebase Cloud Messaging and email notifications.
+-**Disaster Reporting and Tracking:**
+  - Submit Disaster Reports: Users can report incidents without needing an account, including details such as type, location, photos, and coordinates.
+  - Map Integration: Interactive maps provide real-time visualization of disaster reports, resources, and shelter locations.
+  - Status Monitoring: Registered users can track the status of their submitted reports, ensuring transparency and accountability.
+-**Alerts and Notifications:**
+  - Push Notifications: Immediate alerts through Firebase Cloud Messaging inform users of new disasters or relevant updates based on their location.
+  - Email Notifications: Email alerts deliver timely information about critical incidents or resource availability.
+-**Role-Specific Functionalities:**
+ - Citizens:
+    Submit reports, monitor status updates, and receive safety warnings.
+ - Authorities:
+    Approve, reject, and manage disaster reports.
+    Categorize, prioritize, and link incidents for better incident management.
+    Broadcast safety warnings and updates to citizens.
+ - Humanitarian Organizations:
+    Track resource needs and availability.
+    Add or update shelter and resource information on the map.
+    Coordinate resource allocation to disaster-affected areas.
+-**Advanced Resource Management:**
+  - Task Creation: Authorities can assign tasks to humanitarian organizations based on incident data and available resources.
+  - Resource Availability Updates: Organizations can maintain real-time information on available resources like food, water, and medical supplies.
+  - Dashboard View: Provides insights into resource allocation, pending requests, and fulfillment status.
+-**Data Analysis and Reporting:**
+  - Incident Statistics: Authorities access visualizations and exportable data to track trends and inform decision-making.
+  - Needs Estimation: Analytical reports help humanitarian organizations assess citizen needs (e.g., shelter, medical assistance) based on disaster type 
+    and location.
 - **Database Management:**
   - Utilizes PostgreSQL for storing user data, reports, safety measures, and report locations.
 
