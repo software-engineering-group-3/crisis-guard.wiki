@@ -1,6 +1,6 @@
 # **Use case diagrams**
 
-### Diagram 1
+### Diagram 1(UC1, UC2, UC3)
 ![useCaseDiag1](https://github.com/user-attachments/assets/3ebac2da-6e3c-4627-bb39-9a8cb908dced)
 ### Diagram 2
 ![UseCaseDiag2](https://github.com/user-attachments/assets/d137f635-d08b-4892-93bb-26c28b885f0a)
