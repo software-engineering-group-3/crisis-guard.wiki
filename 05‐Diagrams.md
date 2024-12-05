@@ -13,7 +13,7 @@
 
 # **Sequence diagrams**
 ### User login
-![seq](https://github.com/user-attachments/assets/784d8f80-86a1-4653-9345-0c20d4155e03)
+![1000025156](https://github.com/user-attachments/assets/c8d2aa24-5966-4798-95f3-c2792c7a120b)
 ### Fetching map data
 ![SeqDiag1](https://github.com/user-attachments/assets/67249500-5a40-49d4-bdfa-0994f6fcd03a)
 ### Push notification system and message delivery
