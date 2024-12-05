@@ -60,7 +60,7 @@ Similar projects to CrisisGuard include platforms like Ushahidi, a crowdsourcing
   - https://www.ushahidi.com/
   - https://sahanafoundation.org/eden/
 
-## Project Scope:
+## Project Scope
 CrisisGuard is designed to function as a comprehensive disaster management system that bridges communication gaps among citizens, authorities, and humanitarian organizations. By integrating advanced reporting tools, notifications, and resource management features, it facilitates efficient disaster response and recovery operations.
 
 This extended description highlights CrisisGuard’s robust feature set and scalability, emphasizing its vital role in modern disaster management.
