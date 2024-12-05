@@ -17,7 +17,8 @@
 ### Fetching map data
 ![SeqDiag1](https://github.com/user-attachments/assets/67249500-5a40-49d4-bdfa-0994f6fcd03a)
 ### Push notification system and message delivery
-![sequence_3](https://github.com/user-attachments/assets/4517fa30-942f-4a4e-824d-edcfeaf4d82c)
+<img width="528" alt="sequence_push_n" src="https://github.com/user-attachments/assets/c60fe3a4-5aea-4a14-884c-4951e310993c">
+
 
 # Database diagram
 
