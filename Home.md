@@ -48,7 +48,7 @@ Crisis Guard is a web application designed for crisis management. It offers secu
   - Needs Estimation: Analytical reports help humanitarian organizations assess citizen needs (e.g., shelter, medical assistance) based on disaster type 
     and location.
 
-- **Database Management:**
+-**Database Management:**
   - Utilizes PostgreSQL for storing user data, reports, safety measures, and report locations.
 
 ### Purpose:
