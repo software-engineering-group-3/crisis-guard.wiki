@@ -103,3 +103,34 @@ Crisis guard uses the following 3rd party APIs:
 - **OAuth 2.0** - for authentication, in the front- and back-end
 - **Firebase Cloud Messaging** - for sending browser notifications, in the back-end
 - **OpenStreetMaps** - for displaying the map in the front end, and getting detailed map information in the back-end
+
+### Core Components & Interactions
+
+![image](https://github.com/user-attachments/assets/292548c9-85c9-4096-a310-d344f29726ac)
+
+Description:
+- The User Interface (UI) sends AJAX requests to the AJAX Subsystem, which communicates with the REST Server.
+- The REST Server interacts with the Database for data operations (CRUD) and also integrates with Third-Party APIs (OAuth, Firebase, OpenStreetMap).
+- The Database stores user and disaster report data.
+
+
+### Main Subsystems and Their Connections
+
+![image](https://github.com/user-attachments/assets/bdc05cc4-2f93-4d6b-93f2-fb8632bd0e28)
+
+Description:
+- Authentication handles login via OAuth.
+- User Management manages user data.
+- Notification Process sends alerts via Firebase based on the disaster information in the Database.
+- Database stores all data related to reports, users, and other system information.
+
+
+### Data Flow Between Components
+
+![image](https://github.com/user-attachments/assets/0221448d-6401-485f-bf7c-79e9aa249d57)
+
+Description:
+- User Interface sends AJAX requests to the REST Server for data (e.g., reports, login).
+- The REST Server communicates with the Database to retrieve or update disaster reports and user data.
+- If a new disaster is confirmed, the Notification Process checks the Database and sends alerts via Firebase to relevant users.
+- Third-Party APIs (e.g., OpenStreetMap for maps and Firebase for notifications) assist in sending notifications and providing map data.
