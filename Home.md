@@ -54,6 +54,12 @@ Crisis Guard is a web application designed for crisis management. It offers secu
 ### Purpose:
 Humanitarian organizations can view information about citizens' needs, such as accommodation, food, or medical assistance. This enables them to plan and coordinate their activities effectively during crisis situations. The application allows adding information about available resources and aid actions, improving cooperation between humanitarian organizations and authorities to better coordinate relief efforts and optimize resources. Authorities have access to all submissions through the app. Editors can review, approve, or reject submissions, analyze situations, link similar reports, and suggest additional resources or measures. Authorities can also generate statistical reports that include the number of reports, types of disasters, and the effectiveness of crisis responses.
 
+### Similar Projects:
+Similar projects to CrisisGuard include platforms like Ushahidi, a crowdsourcing tool used to map crisis reports during events like natural disasters and political unrest, and Sahana Eden, an open-source disaster management system providing tools for tracking resources, managing shelters, and coordinating humanitarian efforts. Additionally, government-led systems like FEMA’s Disaster Information Management System (DIMS) in the U.S. and the Humanitarian Data Exchange (HDX) by the UN Office for the Coordination of Humanitarian Affairs (OCHA) showcase how technology aids in disaster preparedness and response. These platforms emphasize data-driven decision-making, community involvement, and efficient resource allocation—similar principles that drive CrisisGuard’s design.
+-**References:**
+  - https://www.ushahidi.com/
+  - https://sahanafoundation.org/eden/
+
 ## Project Scope:
 CrisisGuard is designed to function as a comprehensive disaster management system that bridges communication gaps among citizens, authorities, and humanitarian organizations. By integrating advanced reporting tools, notifications, and resource management features, it facilitates efficient disaster response and recovery operations.
 
