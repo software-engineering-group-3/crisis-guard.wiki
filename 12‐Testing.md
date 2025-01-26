@@ -1,6 +1,8 @@
 ### Testing in Crisis Guard
 Testing is an essential phase of software development, ensuring the functionality, reliability, and correctness of the application. The testing strategy for Crisis Guard involved unit testing, integration testing, and controller-level testing to verify the system's core components and interactions. Below is a detailed description of the tests performed:
 
+## Unit tests
+
 **1. Report Repository Tests**
 
 The ReportRepository class handles database interactions for managing report data. The following tests were conducted:
@@ -55,13 +57,34 @@ This test evaluated the controller's response when a report does not exist. It s
 - **Result:**
 The controller correctly threw a 404 NOT_FOUND error when attempting to retrieve a non-existent report.
 
-**Key Testing Practices**
+-**Source Code** available in the backend part of our main branch.
 
--**Role-Based Access Control Verification:**
-The CheckRole component was mocked to ensure controllers enforced role-based access control before executing actions.
+## System Tests
 
--**Assertions and Verification:**
-Tests employed assertions to verify expected outcomes and repository method invocations to ensure interactions occurred as intended.
+**1. User Login Test**
+Testing is a User able to login in ways specified in the Non-functional requirements. Testing was done using Selenium.
 
-**Conclusion**
-The comprehensive testing of repositories, controllers, and role-based access controls confirms that Crisis Guard's core functionalities perform reliably under various conditions. These tests provide confidence in the system's robustness and ability to handle real-world scenarios effectively.
+- **Result:** 
+The test was unsuccessful at first, due to issues with connecting OAuth 2.0 with the system. This was later resolved.
+
+**2. User report creation**
+Testing is a User able to create a report with the prespecified necessary info. Testing was done using Selenium.
+
+- **Result:** 
+The test was successful. Users are proven to be able to create reports, provided they enter the information necessary for a report, which was defined in the project documentation.
+
+**3. User report viewing**
+Testing if a User is able to see an already reported incident on our WebApp's map. Testing was done using Selenium.
+
+- **Result:** 
+The test was successful. Users are proven to be able to view reports and data provided with these reports.
+
+## Conclusion
+
+The testing phase for Crisis Guard employed a comprehensive strategy involving unit tests, integration tests, and system-level tests to ensure the application's functionality, reliability, and robustness. Using JUnit for unit and integration tests and Selenium for system tests, we thoroughly verified core components, API endpoints, and user interactions.
+
+Unit tests, focusing on the ReportRepository, PlaceController, and ReportController, demonstrated the correctness of database interactions, logical validations, and controller functionalities. All unit tests passed, confirming the accuracy of the conversion logic, query responses, and proper handling of edge cases like non-existent reports.
+
+System tests evaluated end-to-end workflows such as user login, report creation, and report viewing. While the initial login test uncovered issues related to OAuth 2.0 integration, prompt resolution ensured successful test completion. Tests for report creation and viewing confirmed the application's ability to handle user interactions as per the specified functional requirements.
+
+In summary, the rigorous testing approach validated the application's key functionalities and highlighted areas for improvement during early stages. With all identified issues resolved, Crisis Guard is well-prepared to deliver a reliable and user-friendly experience.
