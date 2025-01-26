@@ -81,7 +81,7 @@ The test was successful. Users are proven to be able to view reports and data pr
 
 ## Conclusion
 
-The testing phase for Crisis Guard employed a comprehensive strategy involving unit tests, integration tests, and system-level tests to ensure the application's functionality, reliability, and robustness. Using JUnit for unit and integration tests and Selenium for system tests, we thoroughly verified core components, API endpoints, and user interactions.
+The testing phase for Crisis Guard employed a comprehensive strategy involving unit tests, integration tests, and system-level tests to ensure the application's functionality, reliability, and robustness. Using JUnit and Mockito for unit and integration tests and Selenium for system tests, we thoroughly verified core components, API endpoints, and user interactions.
 
 Unit tests, focusing on the ReportRepository, PlaceController, and ReportController, demonstrated the correctness of database interactions, logical validations, and controller functionalities. All unit tests passed, confirming the accuracy of the conversion logic, query responses, and proper handling of edge cases like non-existent reports.
 
